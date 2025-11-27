@@ -1,0 +1,33 @@
+#!/bin/bash
+set -euo pipefail
+LOGDIR="$HOME/plannza/logs"
+mkdir -p "$LOGDIR"
+RUN="run-$(date +%Y%m%d-%H%M%S)"
+LOG="$LOGDIR/$RUN.log"
+
+{
+  echo "Plannza $RUN"
+  echo "Prompt: $*"
+  echo
+
+  plan=$(gemini-cli "$*")
+  echo "$plan" > "$LOGDIR/$RUN-gemini.txt"
+
+  if echo "$plan" | jq -e '.tasks and length > 0' >/dev/null; then
+    echo "$plan" | jq -c '.tasks[]' | while IFS= read -r task; do
+      agent=$(echo "$task" | jq -r '.agent')
+      sub=$(echo "$task" | jq -r '.task')
+      echo "→ $agent → $sub"
+      case "$agent" in
+        claude)   echo "─── CLAUDE ───"; claude-cli "$sub" ;;
+        deepseek) echo "─── DEEPSEEK ───"; deepseek-cli "$sub" ;;
+        grok)     echo "─── GROK ───"; grok-cli "$sub" ;;
+        *)        echo "unknown agent $agent" ;;
+      esac
+      echo
+    done
+  else
+    echo "No task plan received – raw Gemini output:"
+    echo "$plan"
+  fi
+} | tee "$LOG"

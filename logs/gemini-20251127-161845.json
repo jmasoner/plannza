@@ -1,0 +1,24 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "role": "model"
+      },
+      "finishReason": "MAX_TOKENS",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 850,
+    "totalTokenCount": 1873,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 850
+      }
+    ],
+    "thoughtsTokenCount": 1023
+  },
+  "modelVersion": "gemini-2.5-pro",
+  "responseId": "Ts4oadziJbi8qtsPkMf52AM"
+}

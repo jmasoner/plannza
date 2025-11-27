@@ -1,0 +1,155 @@
+
+{
+  "tasks": [
+    {
+      "agent": "claude",
+      "task": "Consolidate all documentation into `docs/master-spec.md`, ensuring a cohesive narrative from technical architecture to business vision. Refine the 'household verb' strategy and future-proofing elements."
+    },
+    {
+      "agent": "deepseek",
+      "task": "Implement the core data models for Product, Pricing, and Pantry. Develop the integration stubs for Grocer APIs, Card Networks, and Partner Portals based on `docs/integrations.md`."
+    },
+    {
+      "agent": "grok",
+      "task": "Design the UI/UX flows for the dashboard, engagement mechanics, and onboarding process. Flesh out the business model details in `docs/business-model.md` and define key analytics metrics in `docs/analytics.md`."
+    }
+  ],
+  "filesystem": [
+    {
+      "path": "README.md",
+      "content": "Plannza: The intelligent household orchestration platform."
+    },
+    {
+      "path": "LICENSE",
+      "content": "MIT License"
+    },
+    {
+      "path": "docs/overview.md",
+      "content": "High-level overview of the Plannza dashboard and user experience."
+    },
+    {
+      "path": "docs/modules.md",
+      "content": "Detailed breakdown of core Plannza engine modules."
+    },
+    {
+      "path": "docs/data-models.md",
+      "content": "Schema definitions for all major data entities."
+    },
+    {
+      "path": "docs/integrations.md",
+      "content": "Specification for third-party API and data integrations."
+    },
+    {
+      "path": "docs/business-model.md",
+      "content": "Details on revenue streams, partnerships, and roadmap."
+    },
+    {
+      "path": "docs/engagement.md",
+      "content": "Strategy for user retention, gamification, and sticky features."
+    },
+    {
+      "path": "docs/onboarding.md",
+      "content": "Flows for user and developer onboarding."
+    },
+    {
+      "path": "docs/vision.md",
+      "content": "Long-term vision, scaling strategy, and market positioning."
+    },
+    {
+      "path": "docs/household.md",
+      "content": "Features and strategies for multi-user household adoption."
+    },
+    {
+      "path": "docs/ecosystem.md",
+      "content": "Documentation on the partner and integration ecosystem."
+    },
+    {
+      "path": "docs/analytics.md",
+      "content": "Specification for analytics, dashboards, and data insights."
+    },
+    {
+      "path": "docs/master-spec.md",
+      "content": "The consolidated master specification for the Plannza platform."
+    }
+  ],
+  "docs": [
+    {
+      "title": "README",
+      "path": "README.md",
+      "content": "Plannza: The intelligent household orchestration platform. Plannza helps families save time and money through smart shopping lists, price intelligence, and automated rewards."
+    },
+    {
+      "title": "LICENSE",
+      "path": "LICENSE",
+      "content": "MIT License\n\nCopyright (c) 2024 Plannza\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+    },
+    {
+      "title": "Plannza Overview",
+      "path": "docs/overview.md",
+      "content": "The Plannza dashboard provides at-a-glance insights into household savings and shopping efficiency. Key UX features include: Savings Metrics (monthly/yearly), Rewards Progress (points/cashback), Pantry Health (inventory status, expiration alerts), Weekly Goals (budget/savings targets), and Streaks (consecutive weeks of meeting goals)."
+    },
+    {
+      "title": "Core Modules",
+      "path": "docs/modules.md",
+      "content": "1. **Shopper Advice Engine**: Provides behavioral guidance, real-time pantry synchronization with household inventory, shopping list optimization based on user history and deals, and intelligent substitution strategies for out-of-stock items or better value alternatives. 2. **Price Intelligence Engine**: Normalizes pricing across different stores and brands, enables unit price comparison (e.g., per ounce, per pound), tracks historical price trends to identify optimal purchase times, and sends alerts for significant price drops on user-tracked items. 3. **Loyalty & Rewards Hub**: Manages linked loyalty cards, aggregates points and cashback from various programs into a single view, provides a portal for partner offers and promotions, and tracks reward accrual and redemption history."
+    },
+    {
+      "title": "Data Models",
+      "path": "docs/data-models.md",
+      "content": "Defines core data schemas for the Plannza platform.\n- **Product Catalog**: `{ \"id\": \"string\", \"name\": \"string\", \"brand\": \"string\", \"category\": \"string\", \"unit\": \"string\", \"price\": \"float\", \"store\": \"string\" }`\n- **Pricing Tables**: `{ \"store\": \"string\", \"product_id\": \"string\", \"unit_price\": \"float\", \"timestamp\": \"datetime\" }`\n- **User Pantry**: `{ \"user_id\": \"string\", \"product_id\": \"string\", \"quantity\": \"integer\", \"expiration_date\": \"date\" }`"
+    },
+    {
+      "title": "Integrations",
+      "path": "docs/integrations.md",
+      "content": "Plannza integrates with a multi-layered ecosystem.\n- **Grocer/Manufacturer APIs**: For real-time product catalog synchronization, inventory levels, and access to promotional data feeds.\n- **Card Networks**: For linking payment cards to enable automatic cashback offers and loyalty point accrual without manual receipt scanning.\n- **Partner Portals**: API-driven integration for reward redemption catalogs and tracking accrual from affiliate partners and other services."
+    },
+    {
+      "title": "Business Model",
+      "path": "docs/business-model.md",
+      "content": "**Layered Revenue Streams**: A freemium model provides core features, while a premium subscription unlocks advanced analytics, family sharing, and deeper integrations. A B2B revenue stream offers anonymized market intelligence to partners.\n**Partner Engagement Strategies**: Tiered partnership program for grocers and CPG brands, offering co-marketing, sponsored recommendations, and access to analytics dashboards.\n**Roadmap Milestones**: Q1: Launch core engine and first grocer integration. Q2: Onboard five major grocers and CPG partners. Q3: Integrate major card networks for automated rewards. Q4: Launch premium subscription tier."
+    },
+    {
+      "title": "User Engagement",
+      "path": "docs/engagement.md",
+      "content": "**Empowerment Flows**: Guided shopping list creation, meal planning wizards, and budget setup assistants that help users feel in control of their spending.\n**Sticky Features**: Real-time pantry inventory tracking with expiration alerts that users come to rely on.\n**Gamification**: Savings streaks, achievement badges for hitting budget goals, and community leaderboards for top savers.\n**Retention Levers**: Personalized push notifications on significant price drops for favorite items and weekly summary emails detailing savings."
+    },
+    {
+      "title": "Onboarding",
+      "path": "docs/onboarding.md",
+      "content": "**Multi-Agent Orchestration**: Plannza's backend uses distinct AI agents for data ingestion (pricing, catalogs), analysis (recommendations), and user interaction (notifications).\n**Developer Onboarding Roadmap**: Provides a comprehensive SDK, interactive API documentation, and sandboxed environments for partners to test integrations.\n**Teachability Principles**: The system learns from user corrections (e.g., overriding a substitution) and preferences to improve its recommendations over time.\n**Team Collaboration Flows**: Shared household accounts allow multiple users to contribute to lists, track pantry items, and manage a unified budget."
+    },
+    {
+      "title": "Vision",
+      "path": "docs/vision.md",
+      "content": "**Scaling Roadmap**: Phase 1: Dominate the grocery sector. Phase 2: Expand to general Consumer Packaged Goods (CPG). Phase 3: Integrate household services (e.g., utilities, subscriptions).\n**Household Verb Strategy**: To make 'Plannza' a verb synonymous with smart, efficient household management ('Did you Plannza the shopping list?').\n**Future-Proofing**: A modular microservices architecture to easily integrate new data sources, such as smart appliances (fridges, pantries) and voice assistants.\n**Adoption Levers**: Focus marketing on demonstrable and immediate user value: saving money and saving time."
+    },
+    {
+      "title": "Household Adoption",
+      "path": "docs/household.md",
+      "content": "**Family/Team Empowerment Flows**: Collaborative features like shared shopping lists, synchronized pantry views, and joint budget tracking empower households to work as a team.\n**Household Transparency**: Clear, intuitive dashboards showing where money is spent and saved, fostering open communication about finances.\n**Adoption Mechanics**: A simple, frictionless invitation system for family members to join a household account.\n**Trust Levers**: Granular data privacy controls and a transparent, easy-to-understand data usage policy are critical for gaining trust within a household."
+    },
+    {
+      "title": "Ecosystem",
+      "path": "docs/ecosystem.md",
+      "content": "**Partnership Ecosystem**: A curated network of grocers, CPG brands, recipe platforms, and financial institutions that creates a comprehensive value proposition.\n**Layered Integrations**: Ranging from basic data feeds for small partners to deep, real-time API-level partnerships with major players.\n**Financial Insights**: Integration with personal finance management apps to show users the direct impact of smart shopping on their overall financial health and goals.\n**Network Effects**: The more users and partners that join, the richer the data becomes, leading to better deals, more accurate recommendations, and a stronger competitive moat."
+    },
+    {
+      "title": "Analytics and Insights",
+      "path": "docs/analytics.md",
+      "content": "**Shopper Psychology Insights**: Analysis of purchasing patterns, brand loyalty vs. price sensitivity, and responses to promotions to build a behavioral profile.\n**Analytics Dashboards**: For users, visualizations of savings trends, spending habits, and rewards earned. For partners, anonymized dashboards on market share, brand performance, and consumer behavior.\n**AI-Powered Insights**: Predictive analytics for demand forecasting (for partners) and personalized recommendations that anticipate user needs (e.g., 'You're likely running low on milk').\n**Partner Intelligence**: Delivery of anonymized, aggregated data on consumer trends, price elasticity, and promotional effectiveness as a B2B service."
+    },
+    {
+      "title": "Master Specification",
+      "path": "docs/master-spec.md",
+      "content": "### Plannza Master Specification ###\n\n**1. Vision: Plannza as a Household Verb**\nOur goal is to make 'Plannza' synonymous with smart household management. This is achieved through a focus on iconic branding, deep cultural adoption, absolute reproducibility of value, and platform stickiness. We will scale from grocery to CPG to household services, future-proofing via a modular architecture.\n\n**2. Technical Orchestration**\nA multi-agent system orchestrates data ingestion, analysis, and user interaction. The modular architecture supports reproducible CLI workflows for developer onboarding and partner integration. Core modules include the Shopper Advice Engine, Price Intelligence Engine, and a centralized Loyalty & Rewards Hub.\n\n**3. Business Model**\nA layered model combines a freemium consumer product with a premium subscription and B2B data services. Partner engagement is tiered, offering co-marketing and partner intelligence. Key roadmap milestones focus on scaling the partner ecosystem and user base before launching premium tiers.\n\n**4. Engagement & Retention**\nEngagement is driven by empowerment flows (e.g., budgeting wizards), sticky features (pantry tracking), and gamification (savings streaks). Retention levers include personalized alerts and clear dashboards demonstrating value through savings metrics and rewards progress.\n\n**5. Onboarding & Collaboration**\nUser onboarding is streamlined for individuals and households. Developer onboarding is supported by a clear roadmap, comprehensive SDKs, and teachability principles where the system learns from user behavior. Collaboration is enabled through shared household accounts.\n\n**6. Household Adoption**\nWe target the entire household unit. Features are designed for family/team empowerment, providing financial transparency and building trust through clear data policies. A simple invite system facilitates easy adoption within a family or team.\n\n**7. Ecosystem & Network Effects**\nA robust ecosystem of grocers, brands, and financial partners is central. Layered integrations and partner portals create network effects, where the platform's value increases with each new user and partner, providing richer financial insights and better deals.\n\n**8. Analytics & Intelligence**\nDeep analytics on shopper psychology fuel our AI-powered insights. Dashboards provide actionable intelligence for both users (personal savings) and partners (market trends), establishing Plannza as a key source of partner intelligence."
+    }
+  ],
+  "versioning": {
+    "changelog": "Follows 'Keep a Changelog' 1.1.0. Sections: Added, Changed, Deprecated, Removed, Fixed, Security.",
+    "doc_revision_policy": "All documentation changes must be submitted via a pull request. The master-spec.md is updated upon the merging of any changes to other doc files.",
+    "semver_policy": "Adheres to Semantic Versioning 2.0.0 (MAJOR.MINOR.PATCH).",
+    "commit_conventions": "Follows Conventional Commits 1.0.0. Type scopes: feat, fix, docs, style, refactor, test, chore.",
+    "branching_model": "GitFlow: `main` for production releases, `develop` for integration, `feature/` for new development, `hotfix/` for urgent fixes.",
+    "review_checklist": "1. Code builds and passes all tests. 2. Documentation is updated. 3. Follows commit conventions. 4. Approved by at least one other team member."
+  }
+}

@@ -1,0 +1,39 @@
+```json
+{
+  "tasks": [
+    {
+      "agent": "claude",
+      "task": "Create the initial project structure and baseline documentation."
+    },
+    {
+      "agent": "deepseek",
+      "task": "Develop the core application logic in 'src/app.js' and write corresponding unit tests."
+    },
+    {
+      "agent": "grok",
+      "task": "Review the entire codebase for style consistency and adherence to the branching model."
+    }
+  ],
+  "filesystem": [
+    {
+      "path": "src/app.js",
+      "content": "console.log('Hello, Plannza!');"
+    }
+  ],
+  "docs": [
+    {
+      "title": "Project README",
+      "path": "README.md",
+      "content": "# Project Alpha\n\nThis is the main project file."
+    }
+  ],
+  "versioning": {
+    "changelog": "Maintain a CHANGELOG.md file based on Conventional Commits.",
+    "doc_revision_policy": "Docs are versioned with the code. Every feature PR must include documentation updates.",
+    "semver_policy": "Follow Semantic Versioning 2.0.0. Pre-1.0 versions are 0.Y.Z.",
+    "commit_conventions": "Use Conventional Commits specification (e.g., feat, fix, docs, chore).",
+    "branching_model": "GitFlow: feature branches off 'develop', release branches, and 'main' for production.",
+    "review_checklist": "1. Code builds successfully. 2. All tests pass. 3. Documentation is updated. 4. Follows commit conventions."
+  }
+}
+```

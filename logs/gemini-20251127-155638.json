@@ -1,0 +1,30 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "```json\n{\n  \"tasks\": [\n    {\n      \"agent\": \"claude\",\n      \"task\": \"Create the initial project structure and baseline documentation.\"\n    },\n    {\n      \"agent\": \"deepseek\",\n      \"task\": \"Develop the core application logic in 'src/app.js' and write corresponding unit tests.\"\n    },\n    {\n      \"agent\": \"grok\",\n      \"task\": \"Review the entire codebase for style consistency and adherence to the branching model.\"\n    }\n  ],\n  \"filesystem\": [\n    {\n      \"path\": \"src/app.js\",\n      \"content\": \"console.log('Hello, Plannza!');\"\n    }\n  ],\n  \"docs\": [\n    {\n      \"title\": \"Project README\",\n      \"path\": \"README.md\",\n      \"content\": \"# Project Alpha\\n\\nThis is the main project file.\"\n    }\n  ],\n  \"versioning\": {\n    \"changelog\": \"Maintain a CHANGELOG.md file based on Conventional Commits.\",\n    \"doc_revision_policy\": \"Docs are versioned with the code. Every feature PR must include documentation updates.\",\n    \"semver_policy\": \"Follow Semantic Versioning 2.0.0. Pre-1.0 versions are 0.Y.Z.\",\n    \"commit_conventions\": \"Use Conventional Commits specification (e.g., feat, fix, docs, chore).\",\n    \"branching_model\": \"GitFlow: feature branches off 'develop', release branches, and 'main' for production.\",\n    \"review_checklist\": \"1. Code builds successfully. 2. All tests pass. 3. Documentation is updated. 4. Follows commit conventions.\"\n  }\n}\n```"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 295,
+    "candidatesTokenCount": 402,
+    "totalTokenCount": 1338,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 295
+      }
+    ],
+    "thoughtsTokenCount": 641
+  },
+  "modelVersion": "gemini-2.5-pro",
+  "responseId": "IMkoaZr3BL7oz7IPuei6qAk"
+}
